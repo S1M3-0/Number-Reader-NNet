@@ -1,0 +1,8 @@
+Initial tests:
+Learning rate at 0.1, training 10 epochs gave 94.42%, on 40 epochs gave 94.28%
+Slower rate is needed, changing to 0.05
+40 epochs at 0.05 gives 94.089, 10 gives 94.06
+Change lr to 0.01
+10 epochs: 93.5, 20: 93.77, 40: 94.28, 80: 94.679
+lr to 0.001
+160 epochs: 93.32%
